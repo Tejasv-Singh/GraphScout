@@ -1,0 +1,15 @@
+langchain
+langchain-community
+langchain-openai
+langchain-experimental
+neo4j
+chromadb
+fastapi
+uvicorn
+streamlit
+streamlit-agraph
+pydantic
+pydantic-settings
+python-dotenv
+openai
+tiktoken
